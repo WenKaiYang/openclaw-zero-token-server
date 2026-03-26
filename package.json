@@ -1,0 +1,45 @@
+{
+  "name": "openclaw-zero-token-server",
+  "version": "1.0.0",
+  "description": "Zero Token AI Service with OpenAI-compatible API",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsx watch src/index.ts",
+    "start": "node dist/index.js",
+    "lint": "eslint src/ --ext .ts",
+    "test": "jest"
+  },
+  "keywords": [
+    "openclaw",
+    "zero-token",
+    "ai",
+    "openai",
+    "browser-automation"
+  ],
+  "author": "",
+  "license": "MIT",
+  "type": "commonjs",
+  "dependencies": {
+    "axios": "^1.13.6",
+    "body-parser": "^1.20.2",
+    "cors": "^2.8.6",
+    "express": "^4.22.1",
+    "node-cache": "^5.1.2",
+    "playwright": "^1.40.0",
+    "winston": "^3.19.0"
+  },
+  "devDependencies": {
+    "@types/cors": "^2.8.19",
+    "@types/express": "^4.17.0",
+    "@types/jest": "^29.5.0",
+    "@types/node": "^20.10.0",
+    "eslint": "^8.55.0",
+    "jest": "^29.7.0",
+    "tsx": "^4.21.0",
+    "typescript": "^5.9.3"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
